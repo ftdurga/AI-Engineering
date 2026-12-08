@@ -1,0 +1,26 @@
+[
+    {
+        "destination": "Tokyo",
+        "price": 450,
+        "currency": "SGD",
+        "airline": "Airline A"
+    },
+    {
+        "destination": "Seoul",
+        "price": 380,
+        "currency": "SGD",
+        "airline": "Airline B"
+    },
+    {
+        "destination": "Bangkok",
+        "price": 220,
+        "currency": "SGD",
+        "airline": "Airline C"
+    },
+    {
+        "destination": "Taipei",
+        "price": 320,
+        "currency": "SGD",
+        "airline": "Airline D"
+    }
+]

@@ -1,0 +1,39 @@
+
+{
+  "CS101": {
+    "name": "Introduction to Programming",
+    "credits": 4,
+    "prerequisites": [],
+    "description": "Introduces programming fundamentals using Python."
+  },
+  "CS201": {
+    "name": "Data Structures and Algorithms",
+    "credits": 4,
+    "prerequisites": ["CS101"],
+    "description": "Covers data structures, algorithms and complexity."
+  },
+  "CS210": {
+    "name": "Database Systems",
+    "credits": 3,
+    "prerequisites": [],
+    "description": "Covers relational databases, SQL and database design."
+  },
+  "MATH201": {
+    "name": "Linear Algebra",
+    "credits": 3,
+    "prerequisites": [],
+    "description": "Covers vectors, matrices and linear transformations."
+  },
+  "CS301": {
+    "name": "Machine Learning",
+    "credits": 4,
+    "prerequisites": ["CS201", "MATH201"],
+    "description": "Introduces supervised and unsupervised machine learning."
+  },
+  "CS302": {
+    "name": "Deep Learning",
+    "credits": 4,
+    "prerequisites": ["CS301"],
+    "description": "Covers neural networks and deep learning architectures."
+  }
+}
